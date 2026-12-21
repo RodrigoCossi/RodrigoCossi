@@ -30,7 +30,7 @@
   - [Vox Flow (for Linux)](https://github.com/RodrigoCossi/VoxFlow4Linux)
   - [Claude Session Tree](https://github.com/RodrigoCossi/claude-code-session-tree)
 - <b>Utilities</b>
-  - [Endpoint Atlas - AI-Powered API Reverse Engineering and Security Reconnaissance Toolkit](https://github.com/RodrigoCossi/endpoint-atlas)
+  - [Endpoint Atlas](https://github.com/RodrigoCossi/endpoint-atlas)
   <!-- - [Network Diagnostics Tool](https://github.com/RodrigoCossi/NetworkScanner) -->
   - [<!--Jiggle Bot - -->Programmatic Mouse Jiggler](https://github.com/RodrigoCossi/JiggleBot)
   - [<!--JWT_Auth - -->JWT Authentication API](https://github.com/RodrigoCossi/JWT_Auth)
