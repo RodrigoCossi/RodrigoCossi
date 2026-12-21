@@ -1,64 +1,73 @@
-<h1>Hi, I'm Rodrigo! <br/>
-<!-- <a href="https://github.com/RodrigoCossi">Programmer</a>, <a href="https://www.linkedin.com/in/rodrigo-cossi-867679162/">Cybersecurity Professional</a> -->
-<!-- <a href="https://www.linkedin.com/in/rodrigo-cossi-867679162/">Programmer</a>, <a href="https://www.certifiedcyberprofessional.com/team-4">Cybersecurity Professional</a> -->
-</h1>
+# Hi, I'm Rodrigo 👋
 
-<!-- <h3>I'm a versatile Full Stack Software Engineer, AI Consultant and a certified Cybersecurity professional. Here you can find some of my hobby projects.</h3> -->
-<h3>Full Stack Engineer, AI Consultant, and Certified Cybersecurity Professional. I build secure, intelligent systems and experiment with AI‑driven automation. This repo is where I share my side projects, prototypes, and ideas.</h3>
+### Full Stack Engineer · AI Consultant · Certified Cybersecurity Professional
 
-<h2>🔐 Cybersecurity Projects:</h2>
+I build secure software, explore AI-driven automation, and develop tools across application engineering, cybersecurity, and networking.
 
-- <b>Defensive security</b>
-  - [<!-- Secure Wipe - -->Military Grade Disk Sanitizer](https://github.com/RodrigoCossi/SecureWipe)
-  - [<!--ARP Sentinel - -->ARP Poisoning Detector](https://github.com/RodrigoCossi/ARP-Sentinel)
-  - [<!--RDP Radar - -->Geotracking RDP attack attempts with Azure Sentinel](https://github.com/RodrigoCossi/RDP-SIEM)
-  - [<!--RDP Radar - -->Distributed Vulnerability Scanner](https://github.com/RodrigoCossi/Distributed-Vulnerability-Scanner)
-- <b>Offensive security</b>
-  - [<!--Switch Killer - -->Hybrid MAC Flooding Tool](https://github.com/RodrigoCossi/SwitchKiller)
-  - [<!--ARP Spoofer - -->Manipulating ARP caches to intercept traffic on a local network](https://github.com/RodrigoCossi/ARP-Spoofer)
-  - [<!--Key Hook - -->Exploiting DLL injections for Keylogging](https://github.com/RodrigoCossi/KeyHook)
-  - [<!--Ransomware - -->Ransomware - Proof of Concept](https://github.com/RodrigoCossi/Ransomware)
-  - [<!--Ransomware - -->Dark Sword exploit](https://github.com/RodrigoCossi/DarkSword-RCE)
-   <!-- - [DDoS Botnet](https://github.com/RodrigoCossi/DDoS-Botnet) -->
+![Software Engineering](https://img.shields.io/badge/Software%20Engineering-2563EB?style=flat-square) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-059669?style=flat-square) ![AI%20%26%20Automation](https://img.shields.io/badge/AI%20%26%20Automation-7C3AED?style=flat-square)
 
-<h2>🌐 Web & 🖥️ Desktop App Projects:</h2>
+[LinkedIn](https://www.linkedin.com/in/rodrigo-cossi-867679162/) · [GitHub](https://github.com/RodrigoCossi)
 
-- <b>Machine Learning & AI</b>
-  - [<!--FaceID - -->Facial Detection and Identification](https://github.com/RodrigoCossi/FaceID)
-  - [<!--FaceID - -->Cyber Incident Manager](https://github.com/RodrigoCossi/cyber-incident-manager)
-  - [<!--FaceID - -->Telegram voice auth middleware](https://github.com/RodrigoCossi/VoiceAuth)
-  - [Vox Flow (for Linux)](https://github.com/RodrigoCossi/VoxFlow4Linux)
-  - [Claude Session Tree](https://github.com/RodrigoCossi/claude-code-session-tree)
-- <b>Utilities</b>
-  - [Endpoint Atlas - AI-Powered API Reverse Engineering and Security Reconnaissance Toolkit](https://github.com/RodrigoCossi/endpoint-atlas)
-  <!-- - [Network Diagnostics Tool](https://github.com/RodrigoCossi/NetworkScanner) -->
-  - [<!--Jiggle Bot - -->Programmatic Mouse Jiggler](https://github.com/RodrigoCossi/JiggleBot)
-  - [<!--JWT_Auth - -->JWT Authentication API](https://github.com/RodrigoCossi/JWT_Auth)
-  - [<!--Cryptography - -->Cryptography Interactive Tools](https://github.com/RodrigoCossi/Cryptography)
-  - [Media Grab](https://github.com/RodrigoCossi/MediaGrab)
-- <b>Networks</b>
-  <!-- [VPN (WireGuard on Docker - WIP)](https://github.com/RodrigoCossi/DockerVPN) -->
-  - [Onion over VPN](https://github.com/RodrigoCossi/OnionOverVPN)
-    
-<!-- </br>
-<h2>What Copilot says about me:</h2>
-<img width="909" height="602" alt="image" src="https://github.com/user-attachments/assets/d9f19024-a3a9-4d76-bbe1-008e7bb6ea54" /> -->
+---
 
+## ⭐ Featured projects
 
-<!--
-<h2> 📜 Certificates:</h2>
+| Project | Focus | Overview |
+| --- | --- | --- |
+| [**Endpoint Atlas**](https://github.com/RodrigoCossi/endpoint-atlas) | `AI` `Security` | AI-powered API reverse engineering and security reconnaissance toolkit. Private repository. |
+| [**Cyber Incident Manager**](https://github.com/RodrigoCossi/cyber-incident-manager) | `AI` `Security` | Cybersecurity incident management. |
+| [**Claude Session Tree**](https://github.com/RodrigoCossi/claude-code-session-tree) | `AI` `DevTools` | Claude Code session tree tooling. |
 
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
-- <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
+## 🔐 Cybersecurity
 
--->
+### Defensive security
+
+| Project | Focus |
+| --- | --- |
+| [Secure Wipe](https://github.com/RodrigoCossi/SecureWipe) | Disk sanitization |
+| [ARP Sentinel](https://github.com/RodrigoCossi/ARP-Sentinel) | ARP poisoning detection |
+| [RDP SIEM](https://github.com/RodrigoCossi/RDP-SIEM) | RDP attack monitoring with Azure Sentinel |
+| [Distributed Vulnerability Scanner](https://github.com/RodrigoCossi/Distributed-Vulnerability-Scanner) | Vulnerability assessment |
+
+### Offensive security research
+
+| Project | Focus |
+| --- | --- |
+| [Switch Killer](https://github.com/RodrigoCossi/SwitchKiller) | MAC flooding research |
+| [ARP Spoofer](https://github.com/RodrigoCossi/ARP-Spoofer) | ARP security research |
+| [Key Hook](https://github.com/RodrigoCossi/KeyHook) | DLL injection and keylogging research |
+| [Ransomware PoC](https://github.com/RodrigoCossi/Ransomware) | Ransomware research |
+| [Dark Sword RCE](https://github.com/RodrigoCossi/DarkSword-RCE) | Remote code execution research |
+
+<!-- [DDoS Botnet](https://github.com/RodrigoCossi/DDoS-Botnet) -->
+
+## 🤖 AI & Automation
+
+| Project | Focus |
+| --- | --- |
+| [Face ID](https://github.com/RodrigoCossi/FaceID) | Facial detection and identification |
+| [Voice Auth](https://github.com/RodrigoCossi/VoiceAuth) | Voice authentication middleware for Telegram |
+| [Vox Flow](https://github.com/RodrigoCossi/VoxFlow4Linux) | Linux voice tooling |
+
+## ⚙️ Software Engineering & Developer Tools
+
+| Project | Focus |
+| --- | --- |
+| [JWT Auth](https://github.com/RodrigoCossi/JWT_Auth) | JWT authentication API |
+| [Cryptography](https://github.com/RodrigoCossi/Cryptography) | Interactive cryptography tools |
+| [Media Grab](https://github.com/RodrigoCossi/MediaGrab) | Media utility |
+| [Jiggle Bot](https://github.com/RodrigoCossi/JiggleBot) | Programmatic mouse jiggler |
+
+<!-- [Network Diagnostics Tool](https://github.com/RodrigoCossi/NetworkScanner) -->
+
+## 🌐 Networking & Privacy
+
+| Project | Focus |
+| --- | --- |
+| [Onion over VPN](https://github.com/RodrigoCossi/OnionOverVPN) | Onion routing over a VPN |
+
+<!-- [VPN (WireGuard on Docker - WIP)](https://github.com/RodrigoCossi/DockerVPN) -->
+
+---
+
+These repositories contain personal projects, prototypes, and research. Security experiments should be performed only in authorized environments.
