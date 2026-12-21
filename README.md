@@ -31,7 +31,7 @@
   - [Claude Session Tree](https://github.com/RodrigoCossi/claude-code-session-tree)
 - <b>Utilities</b>
   - [Endpoint Atlas - AI-Powered API Reverse Engineering and Security Reconnaissance Toolkit](https://github.com/RodrigoCossi/endpoint-atlas)
-  - [<!--NetworkScanner - -->Network Diagnostics Tool](https://github.com/RodrigoCossi/NetworkScanner)
+  <!-- - [Network Diagnostics Tool](https://github.com/RodrigoCossi/NetworkScanner) -->
   - [<!--Jiggle Bot - -->Programmatic Mouse Jiggler](https://github.com/RodrigoCossi/JiggleBot)
   - [<!--JWT_Auth - -->JWT Authentication API](https://github.com/RodrigoCossi/JWT_Auth)
   - [<!--Cryptography - -->Cryptography Interactive Tools](https://github.com/RodrigoCossi/Cryptography)
